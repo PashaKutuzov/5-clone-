@@ -1,0 +1,1 @@
+import{r as e,j as t,g as i}from"./index-Bd5Bez8k.js";import{M as n}from"./MovieList-C8pTjWqL.js";function f(){const[o,r]=e.useState([]);return e.useEffect(()=>{async function a(){try{const s=await i();s&&s.results&&r(s.results)}catch(s){console.log(s)}}a()},[]),t.jsxs("div",{children:[t.jsx("h1",{children:"Trending today"}),t.jsx(n,{movies:o})]})}export{f as default};

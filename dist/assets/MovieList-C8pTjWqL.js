@@ -1,0 +1,1 @@
+import{a as n,j as t,L as e}from"./index-Bd5Bez8k.js";function l({movies:o}){const i=n();return console.log(i),t.jsx("ul",{children:o.map(s=>t.jsx("li",{children:t.jsx(e,{to:`/movies/${s.id}`,state:i,children:s.title})},s.id))})}export{l as M};
